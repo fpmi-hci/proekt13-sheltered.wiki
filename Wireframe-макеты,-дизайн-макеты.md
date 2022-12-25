@@ -30,22 +30,22 @@
 
 ### Страница "Профиль"
 
-![Профиль wireframe]()
+![Профиль wireframe](https://github.com/fpmi-hci/proekt13-sheltered/blob/main/mockups/wireframing/profile_wireframe.png)
 
 ### Страница "Планировщик питания"
 
-![Планировщик питания wireframe]()
+![Планировщик питания wireframe](https://github.com/fpmi-hci/proekt13-sheltered/blob/main/mockups/wireframing/meal_tracker_wireframe.png)
 
 ## Design
 
 ### Страница "Профиль"
 
-![Профиль figma]()
+![Профиль figma](https://github.com/fpmi-hci/proekt13-sheltered/blob/main/mockups/figma/profile_mobile_design.png)
 
 ### Страница "Планировщик питания"
 
-![Планировщик питания figma]()
+![Планировщик питания figma](https://github.com/fpmi-hci/proekt13-sheltered/blob/main/mockups/figma/meal_tracker_mobile_design.png)
 
 ### Страница "Рецепты"
 
-![Рецепты figma]()
+![Рецепты figma](https://github.com/fpmi-hci/proekt13-sheltered/blob/main/mockups/figma/recipes_mobile_design.png)
